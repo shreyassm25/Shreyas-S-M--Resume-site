@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Shreyas S M</title>
+<meta name="description" content="Resume and bio-data of Shreyas S M, B.E. Computer Science and Engineering student at PESITM, Shivamogga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Shreyas S M</a><button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button><nav id="mainnav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="education.html">Education</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<main><div class="wrap">
+<h1>Contact</h1>
+<p class="lead">Write to me about internships, projects or collaboration.</p>
+<p>Email: <a href="mailto:smshreyas085@gmail.com">smshreyas085@gmail.com</a><br>Phone: <a href="tel:+918762870604">+91 87628 70604</a><br>Address: Maruru, Soraba Post, Soraba(T), Shivamogga-577 429</p>
+
+<h2>Send a message</h2>
+<form class="box" id="contactForm" novalidate>
+<label for="cname">Your name</label>
+<input type="text" id="cname" autocomplete="name"><p class="err"></p>
+<label for="cemail">Email</label>
+<input type="email" id="cemail" autocomplete="email"><p class="err"></p>
+<label for="cmsg">Message</label>
+<textarea id="cmsg" rows="5"></textarea><p class="err"></p>
+<button class="btn" type="submit">Send message</button>
+<div class="ok" role="status">Thank you, <span id="sentName"></span>. Your message has been recorded on this page.</div>
+</form>
+</div></main>
+<footer class="site"><div class="wrap">&copy; <span id="year">2026</span> Shreyas S M (4PM24CS144) &middot; BCS504L Web Technology Lab, PESITM Shivamogga</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
